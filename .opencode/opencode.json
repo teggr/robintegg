@@ -1,0 +1,9 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [".opencode/instructions/posts.md"],
+  "experimental": {
+    "image_generate": {
+      "model": "openai/gpt-image-2.6-flare"
+    }
+  }
+}
