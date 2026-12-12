@@ -34,8 +34,9 @@ Create one article-specific image with a consistent editorial style. This skill 
 ## Generate and deliver
 
 1. Build a prompt containing the article-derived scene, landscape editorial direction, exact title, title placement, crop margins, and exclusions above.
-2. Use the available image-generation tool only in response to an explicit image request. Supply reference images only when the user asks to use them. If generation is unavailable or fails, report that explicitly; do not claim a prompt is a generated image or automatically retry.
-3. Inspect the result for subject relevance, title spelling and legibility, unwanted text, robots, and unsafe cropping. Report any issue that cannot be verified or corrected.
-4. When the request includes adding the image to the site, save it under `_static/images/` with a descriptive filename and reference it as `/images/<filename>` in the post's `image:` field. Preserve unrelated post content and existing assets; do not overwrite an existing image without permission.
-5. Before editing a post, load `voice-skill` and follow the post instructions. After editing a post, run `post-edit-checks` and verify the referenced image exists.
-6. Deliver the generated image and, if integrated, link the updated post and saved asset. Do not claim responsive layout verification unless it was actually performed.
+2. Use an image-generation tool only in response to an explicit image request and only when a compatible tool is available in the current session. Do not assume Copilot provides image generation in every environment or invent a model, configuration, or API. If generation is unavailable or fails, report that explicitly and provide manual visual guidance when useful; do not claim a prompt is a generated image or automatically retry.
+3. Use existing article covers as style guidance when useful. Attach them as model references only if the user asks to use references and the available tool supports image inputs; do not reuse their title text, subjects, or composition.
+4. Inspect the result for subject relevance, title spelling and legibility, unwanted text, robots, and unsafe cropping. Report any issue that cannot be verified or corrected.
+5. When the request includes adding the image to the site, save it under `_static/images/` with a descriptive filename and reference it as `/images/<filename>` in the post's `image:` field. Preserve unrelated post content and existing assets; do not overwrite an existing image without permission.
+6. Before editing a post, follow `.github/instructions/post.instructions.md` and `.github/skills/voice-skill/SKILL.md`. After editing a post, run `.github/skills/post-edit-checks/SKILL.md` and verify the referenced image exists.
+7. Deliver the generated image and, if integrated, link the updated post and saved asset. Do not claim responsive layout verification unless it was actually performed.

@@ -62,7 +62,7 @@ The generated site is written to `generated-site/`.
 - Drafts live in `_drafts/`.
 - Static images live in `_static/images/`.
 
-When creating or editing Markdown content in `_posts/`, `_books/`, `_podcasts/`, `_drafts/`, or `_feeds/`, load the `voice-skill` skill. After creating or editing a blog post, load and run the `post-edit-checks` skill. Blog post instructions are in `.opencode/instructions/posts.md`.
+When creating or editing Markdown content in `_posts/`, `_books/`, `_podcasts/`, `_drafts/`, or `_feeds/`, load `.github/skills/voice-skill/SKILL.md`. After creating or editing a blog post, load and run `.github/skills/post-edit-checks/SKILL.md`. Blog post instructions are in `.github/instructions/post.instructions.md`.
 
 ## Common Tasks
 
@@ -82,7 +82,7 @@ When creating or editing Markdown content in `_posts/`, `_books/`, `_podcasts/`,
 1. Store image files in `_static/images/`.
 2. Reference them from front matter with `/images/<file>`.
 3. Reference them in post bodies with `/images/<file>`.
-4. When asked to create a featured image for a post, use `.opencode/skills/article-generation/SKILL.md` and follow its model selection, reference-image, crop-safety, and verification steps.
+4. When explicitly asked to create a featured image for a post, follow `.github/skills/post-image-generation/SKILL.md`. Do not assume an image-generation tool is available; if the current session has no compatible mechanism, provide manual visual guidance and report that the image could not be generated.
 
 ## CI/CD And Deployment
 

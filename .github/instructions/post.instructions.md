@@ -222,3 +222,5 @@ image: /images/image-name.png
 ```
 
 Images are stored in `_static/images/` and referenced as `/images/` in markdown.
+
+When explicitly asked to create a featured image, follow `.github/skills/post-image-generation/SKILL.md`. Image generation is available only when the current session provides a compatible tool. If it does not, provide manual visual guidance and report that the image could not be generated; do not imply that a prompt or placeholder is a finished image.

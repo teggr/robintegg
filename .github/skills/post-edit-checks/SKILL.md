@@ -44,6 +44,8 @@ Scans all content files in `_posts` and `_podcasts` directories and verifies tha
 .\.github\skills\post-edit-checks\scripts\check-front-matter-images.ps1
 ```
 
+If PowerShell is unavailable, check image references manually and report that the script was not run. The script checks only image references that are present, so separately verify that each edited post has an `image:` field.
+
 **Output:**
 
 - Summary of total files scanned
