@@ -85,6 +85,7 @@ When editing Markdown content, follow the voice and post-quality guidance in:
 1. Store image files in `_static/images/`.
 2. Reference them from front matter with `/images/<file>`.
 3. Reference them in post bodies with `/images/<file>`.
+4. When asked to create a featured image for a post, use `.github/skills/article-generation/SKILL.md` and follow its reference-image, crop-safety, generation, and verification steps.
 
 ## CI/CD And Deployment
 
