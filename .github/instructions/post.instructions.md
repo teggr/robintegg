@@ -209,6 +209,8 @@ Use `.github/skills/post-edit-checks/SKILL.md` for the final review checklist be
 
 ## Images And Assets
 
+When creating a featured image for a post, use `.github/skills/article-generation/SKILL.md` and follow its article-reading, reference-image, crop-safety, generation, and verification workflow.
+
 Inline images in the post body should be referenced using the `/images/` path:
 
 ```markdown
