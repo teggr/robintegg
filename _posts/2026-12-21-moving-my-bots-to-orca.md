@@ -14,7 +14,7 @@ tags:
 
 In [my last article](/2026/12/05/setting-up-agents-in-my-homelab.html), I wrote about setting up agents on an old laptop. I was building separate workspaces for machine administration, repository work and shared tools, then adding the instructions and services each needed.
 
-Since then, [Orca](https://orca.dev) has released a new [bots feature](https://orca.dev/bots). The bots are as near to GrokBots I've seen and also allow me to plug in my existing subscriptions, so I’ve moved the experiment there rather than continuing to build the surrounding platform myself. My bots now run on an Orca server, and I can reach the core team through Slack and can get building again.
+Since then, [Orca](https://orca.dev) has released a new [bots feature](https://orca.dev/bots). The bots are the closest thing to GrokBots I’ve seen and also allow me to plug in my existing subscriptions, so I’ve moved the experiment there rather than continuing to build the surrounding platform myself. My bots now run on an Orca server, and I can reach the core team through Slack, so I can get back to building.
 
 ![Homelab access overview: mobile Slack access, the Tailscale network and the Orca and SSH services on the homelab](/images/orca-homelab-bot-setup.png)
 
@@ -38,6 +38,8 @@ The Orca bots follow a similar shape. Each has a defined purpose and its own con
 ├── MEMORY.md
 └── SOUL.md
 ```
+
+`SOUL.md` describes each bot’s character and role, `MEMORY.md` holds context it should carry between conversations, and `skills/` contains reusable workflows.
 
 ## Building the team has been the fun part
 
