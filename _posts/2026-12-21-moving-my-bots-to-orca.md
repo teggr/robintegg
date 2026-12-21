@@ -3,7 +3,7 @@ layout: post
 title: "Moving my bots to Orca"
 date: "2026-12-21"
 description: "How I moved my homelab agent experiment into Orca while keeping the same principles for bot roles, context and interaction."
-image: /images/orca-homelab-bot-setup.png
+image: /images/moving-my-bots-to-orca.png
 tags:
   - ai
   - agents
