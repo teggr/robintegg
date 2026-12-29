@@ -38,13 +38,13 @@ jobs:
 
       - name: Build with JBang
         run: |
-          if [ -z "$POSTHOG_KEY" ]; then
-            echo "::error::The POSTHOG_KEY repository Actions secret must be configured."
+          if [ -z "$ANALYTICS_SITE_ID" ]; then
+            echo "::error::The ANALYTICS_SITE_ID repository Actions secret must be configured."
             exit 1
           fi
-          jbang --fresh io.github.teggr:electrostatic-cli:0.0.6 build
+          jbang --fresh io.github.teggr:electrostatic-cli:0.0.7 build
         env:
-          POSTHOG_KEY: ${{ secrets.POSTHOG_KEY }}
+          ANALYTICS_SITE_ID: ${{ secrets.ANALYTICS_SITE_ID }}
 
       - name: Publish
         uses: South-Paw/action-netlify-cli@v2
