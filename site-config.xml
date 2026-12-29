@@ -10,6 +10,9 @@
     <!-- use \-\-local for localhost:8000 -->
     <baseUrl>https://robintegg.com</baseUrl>
     <theme>v2</theme>
+    <analytics>
+        <scriptUrl>https://analytics.rebelcraft.dev/tracker.js</scriptUrl>
+    </analytics>
     <!-- socials -->
     <twitterUsername>robintegg</twitterUsername>
     <githubUsername>teggr</githubUsername>

@@ -9,22 +9,22 @@ Uses [electrostatic](https://github.com/teggr/electrostatic) for building and de
 ## Local Development
 
 ```
-jbang --fresh io.github.teggr:electrostatic-cli:0.0.6 build --base-url=http://localhost:8080
-jbang --fresh io.github.teggr:electrostatic-cli:0.0.6 serve --base-url=http://localhost:8080
+jbang --fresh io.github.teggr:electrostatic-cli:0.0.7 build --base-url=http://localhost:8080
+jbang --fresh io.github.teggr:electrostatic-cli:0.0.7 serve --base-url=http://localhost:8080
 ```
 
 ## Publishing
 
 ```
-jbang --fresh io.github.teggr:electrostatic-cli:0.0.6 build
+jbang --fresh io.github.teggr:electrostatic-cli:0.0.7 build
 ```
 
-### PostHog analytics
+### Homelab analytics
 
-The deployment workflow reads the PostHog browser project key from the repository
-Actions **secret** named `POSTHOG_KEY`, not an Actions variable. The build fails if
+The deployment workflow reads the site ID from the repository Actions **secret**
+named `ANALYTICS_SITE_ID`, not an Actions variable. The build fails if
 the secret is missing or empty, rather than deploying without analytics.
 
-Electrostatic embeds the PostHog script when `POSTHOG_KEY` is set in the build
-environment. Local builds can omit it to disable analytics. The default API host
-is `https://eu.i.posthog.com`.
+Electrostatic embeds the [homelab-analytics](https://github.com/teggr/homelab-analytics)
+tracker configured in `site-config.xml` when `ANALYTICS_SITE_ID` is set in the build
+environment. Local builds can omit it to disable analytics.
